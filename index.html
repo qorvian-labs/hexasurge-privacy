@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="How the HexaSurge puzzle game, published by Qorvian Labs, handles your information.">
+<title>HexaSurge — Privacy Policy</title>
+<style>
+  :root {
+    --bg: #f6faff; --surface: #ffffff; --text: #0a1228; --muted: #4d5875;
+    --line: #d6deee; --accent: #5a2bb8; --accent-soft: #eae8fc;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0a1228; --surface: #101b38; --text: #f6faff; --muted: #a9b5d1;
+      --line: #26345a; --accent: #43daf8; --accent-soft: #14214a;
+    }
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 1.0625rem/1.65 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    overflow-wrap: break-word;
+  }
+  a { color: var(--accent); text-underline-offset: 0.15em; }
+  a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; border-radius: 2px; }
+  .skip {
+    position: absolute; left: 1rem; top: -4rem; padding: 0.5rem 0.875rem;
+    background: var(--accent); color: var(--bg); border-radius: 6px; z-index: 1;
+  }
+  .skip:focus { top: 0.75rem; }
+  .wrap { width: min(44rem, 100%); margin-inline: auto; padding-inline: 1.25rem; }
+  .brand { background: #0a1228; color: #f6faff; padding-block: 0.75rem; border-bottom: 2px solid #b14cff; }
+  .brand .wrap { display: flex; align-items: center; gap: 0.75rem; }
+  .brand svg { flex: none; display: block; }
+  .brand p { margin: 0; font-weight: 650; letter-spacing: 0.01em; }
+  header.title { padding-block: 2.5rem 1.25rem; }
+  h1 { margin: 0 0 0.5rem; font-size: clamp(1.875rem, 6vw, 2.5rem); line-height: 1.15; letter-spacing: -0.015em; }
+  .meta { margin: 0; color: var(--muted); font-size: 0.9375rem; }
+  h2 {
+    margin: 2.5rem 0 0.625rem; font-size: 1.3125rem; line-height: 1.3;
+    scroll-margin-top: 1rem;
+  }
+  h3 { margin: 1.5rem 0 0.375rem; font-size: 1.0625rem; }
+  p, ul { margin: 0 0 0.875rem; }
+  ul { padding-inline-start: 1.25rem; }
+  li { margin-bottom: 0.375rem; }
+  .summary {
+    background: var(--accent-soft); border-radius: 10px; padding: 1.125rem 1.25rem;
+    margin-bottom: 1.5rem;
+  }
+  .summary h2 { margin-top: 0; font-size: 1.0625rem; }
+  .summary ul { margin-bottom: 0; }
+  nav.toc { border-block: 1px solid var(--line); padding-block: 1rem; margin-block: 1.5rem; font-size: 0.9688rem; }
+  nav.toc h2 { margin: 0 0 0.5rem; font-size: 1rem; }
+  nav.toc ol { margin: 0; padding-inline-start: 1.5rem; columns: 2 15rem; column-gap: 2rem; }
+  nav.toc li { margin-bottom: 0.25rem; break-inside: avoid; }
+  .table { overflow-x: auto; margin-bottom: 1rem; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); }
+  table { border-collapse: collapse; width: 100%; min-width: 34rem; font-size: 0.9531rem; line-height: 1.5; }
+  th, td { text-align: start; vertical-align: top; padding: 0.625rem 0.75rem; border-bottom: 1px solid var(--line); }
+  thead th { font-weight: 650; }
+  tbody tr:last-child > * { border-bottom: 0; }
+  footer { margin-top: 3rem; border-top: 1px solid var(--line); padding-block: 1.25rem 2.5rem; color: var(--muted); font-size: 0.9375rem; }
+  footer p { margin: 0; }
+  @media print {
+    :root { --bg: #fff; --surface: #fff; --text: #000; --muted: #333; --line: #bbb; --accent: #000; --accent-soft: #fff; }
+    .skip, nav.toc { display: none; }
+    .summary { border: 1px solid #bbb; }
+    table { min-width: 0; }
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#content">Skip to the policy</a>
+<div class="brand"><div class="wrap">
+<svg width="40" height="40" aria-hidden="true" focusable="false" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_1_2)">
+<path d="M408 0H104C46.5624 0 0 46.5624 0 104V408C0 465.438 46.5624 512 104 512H408C465.438 512 512 465.438 512 408V104C512 46.5624 465.438 0 408 0Z" fill="#09152E"/>
+<path d="M180 102L251 143V225L180 266L109 225V143L180 102Z" fill="url(#paint0_linear_1_2)" stroke-width="4" stroke-linejoin="round" stroke="url(#paint1_linear_1_2)"/>
+<path d="M332 102L403 143V225L332 266L261 225V143L332 102Z" fill="url(#paint2_linear_1_2)" stroke-width="4" stroke-linejoin="round" stroke="url(#paint3_linear_1_2)"/>
+<path d="M256 234L327 275V357L256 398L185 357V275L256 234Z" fill="url(#paint4_linear_1_2)" stroke-width="4" stroke-linejoin="round" stroke="url(#paint5_linear_1_2)"/>
+<path opacity="0.16" d="M180 177V194L256 238M256 238L332 194V177M256 238V325" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" stroke="#48E8FF"/>
+<path d="M180 177V194L256 238M256 238L332 194V177M256 238V325" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" stroke="#82F5FF"/>
+<path d="M180 177V194L256 238M256 238L332 194V177M256 238V325" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke="#F1FFFF"/>
+<path opacity="0.18" d="M256 256C265.941 256 274 247.941 274 238C274 228.059 265.941 220 256 220C246.059 220 238 228.059 238 238C238 247.941 246.059 256 256 256Z" fill="#65EDFF"/>
+<path opacity="0.35" d="M256 249C262.075 249 267 244.075 267 238C267 231.925 262.075 227 256 227C249.925 227 245 231.925 245 238C245 244.075 249.925 249 256 249Z" fill="#9AF9FF"/>
+<path d="M256 244C259.314 244 262 241.314 262 238C262 234.686 259.314 232 256 232C252.686 232 250 234.686 250 238C250 241.314 252.686 244 256 244Z" fill="#F3FFFF"/>
+<path d="M180 190C187.18 190 193 184.18 193 177C193 169.82 187.18 164 180 164C172.82 164 167 169.82 167 177C167 184.18 172.82 190 180 190Z" fill="#082D65" stroke-width="4" stroke="#75F4FF"/>
+<path d="M180 183C183.314 183 186 180.314 186 177C186 173.686 183.314 171 180 171C176.686 171 174 173.686 174 177C174 180.314 176.686 183 180 183Z" fill="#F1FFFF"/>
+<path d="M332 190C339.18 190 345 184.18 345 177C345 169.82 339.18 164 332 164C324.82 164 319 169.82 319 177C319 184.18 324.82 190 332 190Z" fill="#25256D" stroke-width="4" stroke="#91EDFF"/>
+<path d="M332 183C335.314 183 338 180.314 338 177C338 173.686 335.314 171 332 171C328.686 171 326 173.686 326 177C326 180.314 328.686 183 332 183Z" fill="#F1FFFF"/>
+<path d="M256 338C263.18 338 269 332.18 269 325C269 317.82 263.18 312 256 312C248.82 312 243 317.82 243 325C243 332.18 248.82 338 256 338Z" fill="#25256D" stroke-width="4" stroke="#91EDFF"/>
+<path d="M256 331C259.314 331 262 328.314 262 325C262 321.686 259.314 319 256 319C252.686 319 250 321.686 250 325C250 328.314 252.686 331 256 331Z" fill="#F1FFFF"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_1_2" x1="113" y1="116" x2="246" y2="264" gradientUnits="userSpaceOnUse">
+<stop stop-color="#16DCEF"/>
+<stop offset="0.48" stop-color="#0879D3"/>
+<stop offset="1" stop-color="#123D99"/>
+</linearGradient>
+<linearGradient id="paint1_linear_1_2" x1="128" y1="120" x2="368" y2="386" gradientUnits="userSpaceOnUse">
+<stop stop-color="#89FCFF"/>
+<stop offset="0.42" stop-color="#40BAFF"/>
+<stop offset="1" stop-color="#B27AFF"/>
+</linearGradient>
+<linearGradient id="paint2_linear_1_2" x1="267" y1="116" x2="395" y2="261" gradientUnits="userSpaceOnUse">
+<stop stop-color="#278DFF"/>
+<stop offset="0.55" stop-color="#5045E8"/>
+<stop offset="1" stop-color="#8C43EC"/>
+</linearGradient>
+<linearGradient id="paint3_linear_1_2" x1="128" y1="120" x2="368" y2="386" gradientUnits="userSpaceOnUse">
+<stop stop-color="#89FCFF"/>
+<stop offset="0.42" stop-color="#40BAFF"/>
+<stop offset="1" stop-color="#B27AFF"/>
+</linearGradient>
+<linearGradient id="paint4_linear_1_2" x1="185" y1="250" x2="320" y2="389" gradientUnits="userSpaceOnUse">
+<stop stop-color="#126CCF"/>
+<stop offset="0.5" stop-color="#4145DA"/>
+<stop offset="1" stop-color="#803CE0"/>
+</linearGradient>
+<linearGradient id="paint5_linear_1_2" x1="128" y1="120" x2="368" y2="386" gradientUnits="userSpaceOnUse">
+<stop stop-color="#89FCFF"/>
+<stop offset="0.42" stop-color="#40BAFF"/>
+<stop offset="1" stop-color="#B27AFF"/>
+</linearGradient>
+<clipPath id="clip0_1_2">
+<rect width="512" height="512" fill="white"/>
+</clipPath>
+</defs>
+</svg>
+<p>Qorvian Labs</p>
+</div></div>
+
+<main id="content" class="wrap">
+<header class="title">
+  <h1>HexaSurge — Privacy Policy</h1>
+  <p class="meta">Effective date: 15 December 2026 &middot; Last updated: 15 December 2026</p>
+</header>
+
+<p>This policy explains how <strong>HexaSurge</strong>, a puzzle game for Android published by <strong>Qorvian Labs</strong> (&ldquo;we&rdquo;, &ldquo;us&rdquo;), handles your information: what stays on your phone, what can leave it, who may process it, and how you can delete it. It describes the current beta version of the game.</p>
+
+<section class="summary" aria-labelledby="summary">
+  <h2 id="summary">The short version</h2>
+  <ul>
+    <li>Your progress and settings are saved on your phone. The game does not send them to us, and we have no server holding them.</li>
+    <li>HexaSurge has no accounts, and this version has no ads, purchases or analytics.</li>
+    <li>If backup is turned on for your phone, Android may copy your saved game to your own Google account.</li>
+    <li>We will update this policy before adding ads or purchases.</li>
+  </ul>
+</section>
+
+<nav class="toc" aria-labelledby="toc">
+  <h2 id="toc">Contents</h2>
+  <ol>
+    <li><a href="#stored">Information stored on your phone</a></li>
+    <li><a href="#leaves">Information that can leave your phone</a></li>
+    <li><a href="#ads">Advertising and rewarded ads</a></li>
+    <li><a href="#purchases">In-app purchases</a></li>
+    <li><a href="#diagnostics">Analytics, crash information and Google services</a></li>
+    <li><a href="#sharing">Sharing and third-party providers</a></li>
+    <li><a href="#international">International processing</a></li>
+    <li><a href="#security">How your information is protected</a></li>
+    <li><a href="#deletion">Keeping and deleting your information</a></li>
+    <li><a href="#children">Children&rsquo;s privacy</a></li>
+    <li><a href="#rights">Your choices and rights</a></li>
+    <li><a href="#changes">Changes to this policy</a></li>
+    <li><a href="#contact">Contact us</a></li>
+  </ol>
+</nav>
+
+<section aria-labelledby="stored">
+  <h2 id="stored">1. Information stored on your phone</h2>
+  <p>HexaSurge saves the following in its own private storage on your phone. Qorvian Labs does not receive it:</p>
+  <ul>
+    <li><strong>Game progress:</strong> levels completed, best scores, stars, trophies, and the level you last opened.</li>
+    <li><strong>Lives and unfinished attempts:</strong> how many lives you have, when they were lost so they can refill, and the moves made in a level you have not finished.</li>
+    <li><strong>Daily puzzle records:</strong> results, attempts, streaks, and the dates and times you played, if the daily puzzle is available in your version.</li>
+    <li><strong>Settings:</strong> sound, volume, vibration, motion and control choices.</li>
+  </ul>
+  <p>The game uses your phone&rsquo;s clock to refill lives and choose the daily puzzle. It does not ask for your name, age, email address or any other personal details, and it has no user accounts.</p>
+  <p>HexaSurge does not request access to your location, contacts, photos, camera, microphone, files or messages.</p>
+</section>
+
+<section aria-labelledby="leaves">
+  <h2 id="leaves">2. Information that can leave your phone</h2>
+  <p>HexaSurge does not declare Android&rsquo;s internet permission, so the game itself does not connect to the internet. These are the ways information connected with the game can still leave your phone:</p>
+  <div class="table" role="region" aria-labelledby="leaves" tabindex="0">
+    <table>
+      <thead>
+        <tr><th scope="col">What</th><th scope="col">Who receives it</th><th scope="col">Why</th><th scope="col">When</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row">A copy of the saved game described in section 1</th>
+          <td>Your own Google account, or your new phone</td>
+          <td>Android&rsquo;s backup and device transfer, so progress can be restored</td>
+          <td>If backup is turned on in your phone&rsquo;s settings, or when you move to a new phone</td>
+        </tr>
+        <tr>
+          <th scope="row">Installation, crash and performance information</th>
+          <td>Google</td>
+          <td>Google Play and Android&rsquo;s own services</td>
+          <td>As described in Google&rsquo;s policies and your phone&rsquo;s settings (see section 5)</td>
+        </tr>
+        <tr>
+          <th scope="row">Your IP address and browser details</th>
+          <td>Your browser and GitHub, which hosts this page</td>
+          <td>To show you this policy</td>
+          <td>When you open this page</td>
+        </tr>
+        <tr>
+          <th scope="row">Your email address and what you write</th>
+          <td>Qorvian Labs and the email providers involved</td>
+          <td>To answer you</td>
+          <td>Only if you email us</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Android&rsquo;s backup is run by Google and your phone, not by us. We cannot see or open those copies.</p>
+</section>
+
+<section aria-labelledby="ads">
+  <h2 id="ads">3. Advertising and rewarded ads</h2>
+  <p><strong>This version shows no ads and does not include advertising software.</strong> It does not declare permission to use the Android advertising ID.</p>
+  <p>A later version may offer ads, including optional ads that give an in-game reward. Advertising services normally collect information such as device identifiers and how you interact with ads. Before we add them, we will update this policy to name the provider, explain what data is involved, and describe the choices available to you.</p>
+</section>
+
+<section aria-labelledby="purchases">
+  <h2 id="purchases">4. In-app purchases</h2>
+  <p><strong>This version sells nothing and does not include Google Play&rsquo;s billing software.</strong> If a later version offers purchases, we will update this policy first to explain what purchase information is used, who receives it and how long it is kept.</p>
+</section>
+
+<section aria-labelledby="diagnostics">
+  <h2 id="diagnostics">5. Analytics, crash information and Google services</h2>
+  <p>We have not added an analytics or crash-reporting service to HexaSurge, and the game does not report to us how you play.</p>
+  <p>HexaSurge runs on Android and is distributed through Google Play, which operate independently of the game. Google Play may give us aggregated statistics, such as installs, and technical crash and performance data from people who have chosen to share usage and diagnostics with Google. If you send feedback or a review through Google Play, we can see it. Google handles this information under its own terms, which we do not control. Read <a href="https://policies.google.com/privacy">Google&rsquo;s Privacy Policy</a>.</p>
+</section>
+
+<section aria-labelledby="sharing">
+  <h2 id="sharing">6. Sharing and third-party providers</h2>
+  <p>We do not sell your information, and the game does not send your information to us or to advertisers. This version is built with open-source software for graphics, sound and storage, which works on your phone.</p>
+  <p>The outside services named in this policy are Google (Android, Google Play and backup) and GitHub (hosting this page). GitHub may log visitors&rsquo; IP addresses; see <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub&rsquo;s privacy statement</a>. This page sets no cookies and contains no analytics.</p>
+</section>
+
+<section aria-labelledby="international">
+  <h2 id="international">7. International processing</h2>
+  <p>Your saved game stays on your phone unless Android backs it up or transfers it. Google, GitHub and email providers may process the information they receive in countries other than yours, under their own policies.</p>
+</section>
+
+<section aria-labelledby="security">
+  <h2 id="security">8. How your information is protected</h2>
+  <ul>
+    <li>Saved games are kept in the app&rsquo;s private storage, which Android keeps separate from other apps. HexaSurge does not add its own encryption to them.</li>
+    <li>The game does not send your saved progress over the internet. Google describes how Android backups are protected in its own documentation.</li>
+    <li>This page is served over an encrypted HTTPS connection.</li>
+  </ul>
+  <p>No method of protection is perfect. Someone with control of your unlocked or compromised phone may be able to read or change your saved game.</p>
+</section>
+
+<section aria-labelledby="deletion">
+  <h2 id="deletion">9. Keeping and deleting your information</h2>
+  <p>Your saved game stays on your phone until you remove it. We do not hold a copy, so we cannot delete, restore or retrieve it for you.</p>
+  <ul>
+    <li><strong>Clear storage:</strong> in Android&rsquo;s settings, open the app&rsquo;s page, then Storage, and clear its data. This removes your progress and settings from the phone.</li>
+    <li><strong>Uninstall:</strong> removes the app and its saved data from the phone.</li>
+    <li><strong>Android backups:</strong> a backup copy may remain in your Google account and may be restored if you reinstall the game. You can manage or delete backups in your phone&rsquo;s backup settings or your Google account.</li>
+    <li><strong>Emails to us:</strong> we keep them only as long as needed to deal with your message or meet a legal obligation. You can ask us to delete them.</li>
+  </ul>
+  <p>HexaSurge has no user accounts, so there is no account to delete.</p>
+</section>
+
+<section aria-labelledby="children">
+  <h2 id="children">10. Children&rsquo;s privacy</h2>
+  <p>HexaSurge does not ask for anyone&rsquo;s age or personal details, and the game does not send us information about any player, including children. If you believe a child has sent us personal information, for example by email, please contact us and we will delete it.</p>
+</section>
+
+<section aria-labelledby="rights">
+  <h2 id="rights">11. Your choices and rights</h2>
+  <p>You can change your settings in the game and delete your saved data at any time, as described above. Depending on where you live, you may have legal rights over your personal data, such as access, correction, deletion or objection. We do not hold your saved game, but you can contact us with any privacy request. Requests about data held by Google should go to Google.</p>
+</section>
+
+<section aria-labelledby="changes">
+  <h2 id="changes">12. Changes to this policy</h2>
+  <p>We will update this page if the way HexaSurge handles information changes, and change the dates at the top. We will update it before adding advertising, purchases, analytics or online features. Where a change is significant, we will also give notice in the game or on Google Play where appropriate.</p>
+</section>
+
+<section aria-labelledby="contact">
+  <h2 id="contact">13. Contact us</h2>
+  <p>For privacy questions or requests, contact Qorvian Labs, the publisher of HexaSurge, at <a href="mailto:ammad172@gmail.com">ammad172@gmail.com</a>.</p>
+</section>
+</main>
+
+<footer><div class="wrap"><p>&copy; 2026 Qorvian Labs.</p></div></footer>
+</body>
+</html>
