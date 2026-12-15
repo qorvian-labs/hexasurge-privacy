@@ -139,7 +139,7 @@
 <main id="content" class="wrap">
 <header class="title">
   <h1>HexaSurge — Privacy Policy</h1>
-  <p class="meta">Effective date: 15 December 2026 &middot; Last updated: 15 December 2026</p>
+  <p class="meta">Effective date: 16 December 2026 &middot; Last updated: 16 December 2026</p>
 </header>
 
 <p>This policy explains how <strong>HexaSurge</strong>, a puzzle game for Android published by <strong>Qorvian Labs</strong> (&ldquo;we&rdquo;, &ldquo;us&rdquo;), handles your information: what stays on your phone, what can leave it, who may process it, and how you can delete it. It describes the current beta version of the game.</p>
@@ -148,7 +148,9 @@
   <h2 id="summary">The short version</h2>
   <ul>
     <li>Your progress and settings are saved on your phone. The game does not send them to us, and we have no server holding them.</li>
-    <li>HexaSurge has no accounts, and this version has no ads, purchases or analytics.</li>
+    <li>HexaSurge has no accounts of its own. Connecting to Google Play Games is optional, and the game plays the same without it.</li>
+    <li>If you use Google Play Games with HexaSurge, Google receives your achievements and their progress.</li>
+    <li>This version has no ads or purchases, and we have added no analytics service of our own.</li>
     <li>If backup is turned on for your phone, Android may copy your saved game to your own Google account.</li>
     <li>We will update this policy before adding ads or purchases.</li>
   </ul>
@@ -159,6 +161,7 @@
   <ol>
     <li><a href="#stored">Information stored on your phone</a></li>
     <li><a href="#leaves">Information that can leave your phone</a></li>
+    <li><a href="#playgames">Google Play Games</a></li>
     <li><a href="#ads">Advertising and rewarded ads</a></li>
     <li><a href="#purchases">In-app purchases</a></li>
     <li><a href="#diagnostics">Analytics, crash information and Google services</a></li>
@@ -181,20 +184,27 @@
     <li><strong>Lives and unfinished attempts:</strong> how many lives you have, when they were lost so they can refill, and the moves made in a level you have not finished.</li>
     <li><strong>Daily puzzle records:</strong> results, attempts, streaks, and the dates and times you played, if the daily puzzle is available in your version.</li>
     <li><strong>Settings:</strong> sound, volume, vibration, motion and control choices.</li>
+    <li><strong>Google Play Games, if you connect:</strong> which trophies Google has confirmed, and a scrambled code made from your Play Games player ID. The code lets the game notice a change of account. The ID itself is not saved.</li>
   </ul>
-  <p>The game uses your phone&rsquo;s clock to refill lives and choose the daily puzzle. It does not ask for your name, age, email address or any other personal details, and it has no user accounts.</p>
+  <p>The game uses your phone&rsquo;s clock to refill lives and choose the daily puzzle. It does not ask for your name, age, email address or any other personal details, and it has no user accounts of its own.</p>
   <p>HexaSurge does not request access to your location, contacts, photos, camera, microphone, files or messages.</p>
 </section>
 
 <section aria-labelledby="leaves">
   <h2 id="leaves">2. Information that can leave your phone</h2>
-  <p>HexaSurge does not declare Android&rsquo;s internet permission, so the game itself does not connect to the internet. These are the ways information connected with the game can still leave your phone:</p>
+  <p>HexaSurge does not declare Android&rsquo;s internet permission, so it does not open internet connections of its own. Google Play services, which is part of your phone, does this for Google Play Games. These are the ways information connected with the game can still leave your phone:</p>
   <div class="table" role="region" aria-labelledby="leaves" tabindex="0">
     <table>
       <thead>
         <tr><th scope="col">What</th><th scope="col">Who receives it</th><th scope="col">Why</th><th scope="col">When</th></tr>
       </thead>
       <tbody>
+        <tr>
+          <th scope="row">Your Play Games identity, achievements and their progress, and technical information</th>
+          <td>Google</td>
+          <td>To sign you in and keep your achievements</td>
+          <td>If your version includes Google Play Games (see section 3)</td>
+        </tr>
         <tr>
           <th scope="row">A copy of the saved game described in section 1</th>
           <td>Your own Google account, or your new phone</td>
@@ -205,7 +215,7 @@
           <th scope="row">Installation, crash and performance information</th>
           <td>Google</td>
           <td>Google Play and Android&rsquo;s own services</td>
-          <td>As described in Google&rsquo;s policies and your phone&rsquo;s settings (see section 5)</td>
+          <td>As described in Google&rsquo;s policies and your phone&rsquo;s settings (see section 6)</td>
         </tr>
         <tr>
           <th scope="row">Your IP address and browser details</th>
@@ -225,73 +235,87 @@
   <p>Android&rsquo;s backup is run by Google and your phone, not by us. We cannot see or open those copies.</p>
 </section>
 
+<section aria-labelledby="playgames">
+  <h2 id="playgames">3. Google Play Games</h2>
+  <p>Some versions of HexaSurge can add your trophies to Google Play Games, a service run by Google. If yours can, the Trophy Room has a Google Play Games section. If it does not, this section does not apply to you.</p>
+  <ul>
+    <li><strong>Signing in:</strong> if you already use Google Play Games, Google may sign you in automatically when the game starts. Otherwise nothing is connected unless you choose Connect. You never have to sign in to play.</li>
+    <li><strong>What the game receives:</strong> your Play Games player ID, gamer name and picture. The game uses only the ID, and keeps only the scrambled code described in section 1. It does not receive your Google password or ask for your email address. We do not receive any of this.</li>
+    <li><strong>What Google receives:</strong> the achievements you earn and your progress towards them, including those you earned before connecting. Google says its Play Games software also collects your gamer identity, usage analytics and diagnostic information, and sends it over an encrypted connection.</li>
+    <li><strong>Who can see it:</strong> your Play Games profile and achievements may be visible to other people, depending on your Play Games privacy settings.</li>
+    <li><strong>Stopping:</strong> you can stop HexaSurge using Google Play Games in your phone&rsquo;s Google Play Games settings. Your trophies stay on your phone.</li>
+  </ul>
+  <p>Google handles this information under <a href="https://policies.google.com/privacy">its Privacy Policy</a>. Google Play Console may show us totals, such as how many players earned an achievement.</p>
+</section>
+
 <section aria-labelledby="ads">
-  <h2 id="ads">3. Advertising and rewarded ads</h2>
+  <h2 id="ads">4. Advertising and rewarded ads</h2>
   <p><strong>This version shows no ads and does not include advertising software.</strong> It does not declare permission to use the Android advertising ID.</p>
   <p>A later version may offer ads, including optional ads that give an in-game reward. Advertising services normally collect information such as device identifiers and how you interact with ads. Before we add them, we will update this policy to name the provider, explain what data is involved, and describe the choices available to you.</p>
 </section>
 
 <section aria-labelledby="purchases">
-  <h2 id="purchases">4. In-app purchases</h2>
+  <h2 id="purchases">5. In-app purchases</h2>
   <p><strong>This version sells nothing and does not include Google Play&rsquo;s billing software.</strong> If a later version offers purchases, we will update this policy first to explain what purchase information is used, who receives it and how long it is kept.</p>
 </section>
 
 <section aria-labelledby="diagnostics">
-  <h2 id="diagnostics">5. Analytics, crash information and Google services</h2>
-  <p>We have not added an analytics or crash-reporting service to HexaSurge, and the game does not report to us how you play.</p>
+  <h2 id="diagnostics">6. Analytics, crash information and Google services</h2>
+  <p>We have not added an analytics or crash-reporting service of our own to HexaSurge, and the game does not report to us how you play. Google&rsquo;s Play Games software collects its own analytics and diagnostics when it is in use, as described in section 3.</p>
   <p>HexaSurge runs on Android and is distributed through Google Play, which operate independently of the game. Google Play may give us aggregated statistics, such as installs, and technical crash and performance data from people who have chosen to share usage and diagnostics with Google. If you send feedback or a review through Google Play, we can see it. Google handles this information under its own terms, which we do not control. Read <a href="https://policies.google.com/privacy">Google&rsquo;s Privacy Policy</a>.</p>
 </section>
 
 <section aria-labelledby="sharing">
-  <h2 id="sharing">6. Sharing and third-party providers</h2>
-  <p>We do not sell your information, and the game does not send your information to us or to advertisers. This version is built with open-source software for graphics, sound and storage, which works on your phone.</p>
-  <p>The outside services named in this policy are Google (Android, Google Play and backup) and GitHub (hosting this page). GitHub may log visitors&rsquo; IP addresses; see <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub&rsquo;s privacy statement</a>. This page sets no cookies and contains no analytics.</p>
+  <h2 id="sharing">7. Sharing and third-party providers</h2>
+  <p>We do not sell your information, and the game does not send your information to us or to advertisers. It sends your achievements to Google only as described in section 3. The rest of the software it is built with, for graphics, sound and storage, works on your phone.</p>
+  <p>The outside services named in this policy are Google (Android, Google Play, Google Play Games and backup) and GitHub (hosting this page). GitHub may log visitors&rsquo; IP addresses; see <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub&rsquo;s privacy statement</a>. This page sets no cookies and contains no analytics.</p>
 </section>
 
 <section aria-labelledby="international">
-  <h2 id="international">7. International processing</h2>
-  <p>Your saved game stays on your phone unless Android backs it up or transfers it. Google, GitHub and email providers may process the information they receive in countries other than yours, under their own policies.</p>
+  <h2 id="international">8. International processing</h2>
+  <p>Your saved game stays on your phone unless Android backs it up or transfers it, or you use Google Play Games, which receives your achievements. Google, GitHub and email providers may process the information they receive in countries other than yours, under their own policies.</p>
 </section>
 
 <section aria-labelledby="security">
-  <h2 id="security">8. How your information is protected</h2>
+  <h2 id="security">9. How your information is protected</h2>
   <ul>
     <li>Saved games are kept in the app&rsquo;s private storage, which Android keeps separate from other apps. HexaSurge does not add its own encryption to them.</li>
-    <li>The game does not send your saved progress over the internet. Google describes how Android backups are protected in its own documentation.</li>
+    <li>The game does not send your saved game over the internet. If you use Google Play Games, Google says achievements are sent over an encrypted connection. Google describes how Android backups are protected in its own documentation.</li>
     <li>This page is served over an encrypted HTTPS connection.</li>
   </ul>
   <p>No method of protection is perfect. Someone with control of your unlocked or compromised phone may be able to read or change your saved game.</p>
 </section>
 
 <section aria-labelledby="deletion">
-  <h2 id="deletion">9. Keeping and deleting your information</h2>
+  <h2 id="deletion">10. Keeping and deleting your information</h2>
   <p>Your saved game stays on your phone until you remove it. We do not hold a copy, so we cannot delete, restore or retrieve it for you.</p>
   <ul>
     <li><strong>Clear storage:</strong> in Android&rsquo;s settings, open the app&rsquo;s page, then Storage, and clear its data. This removes your progress and settings from the phone.</li>
     <li><strong>Uninstall:</strong> removes the app and its saved data from the phone.</li>
     <li><strong>Android backups:</strong> a backup copy may remain in your Google account and may be restored if you reinstall the game. You can manage or delete backups in your phone&rsquo;s backup settings or your Google account.</li>
+    <li><strong>Google Play Games:</strong> clearing storage or uninstalling does not remove achievements already held by Google. You can delete them, or your whole Play Games profile, through Google Play Games or your Google account.</li>
     <li><strong>Emails to us:</strong> we keep them only as long as needed to deal with your message or meet a legal obligation. You can ask us to delete them.</li>
   </ul>
-  <p>HexaSurge has no user accounts, so there is no account to delete.</p>
+  <p>HexaSurge has no user accounts of its own, so there is no HexaSurge account to delete.</p>
 </section>
 
 <section aria-labelledby="children">
-  <h2 id="children">10. Children&rsquo;s privacy</h2>
-  <p>HexaSurge does not ask for anyone&rsquo;s age or personal details, and the game does not send us information about any player, including children. If you believe a child has sent us personal information, for example by email, please contact us and we will delete it.</p>
+  <h2 id="children">11. Children&rsquo;s privacy</h2>
+  <p>HexaSurge does not ask for anyone&rsquo;s age or personal details, and the game does not send us information about any player, including children. Google decides who may use Google Play Games, including any age limits. If you believe a child has sent us personal information, for example by email, please contact us and we will delete it.</p>
 </section>
 
 <section aria-labelledby="rights">
-  <h2 id="rights">11. Your choices and rights</h2>
+  <h2 id="rights">12. Your choices and rights</h2>
   <p>You can change your settings in the game and delete your saved data at any time, as described above. Depending on where you live, you may have legal rights over your personal data, such as access, correction, deletion or objection. We do not hold your saved game, but you can contact us with any privacy request. Requests about data held by Google should go to Google.</p>
 </section>
 
 <section aria-labelledby="changes">
-  <h2 id="changes">12. Changes to this policy</h2>
-  <p>We will update this page if the way HexaSurge handles information changes, and change the dates at the top. We will update it before adding advertising, purchases, analytics or online features. Where a change is significant, we will also give notice in the game or on Google Play where appropriate.</p>
+  <h2 id="changes">13. Changes to this policy</h2>
+  <p>We will update this page if the way HexaSurge handles information changes, and change the dates at the top. We will update it before adding advertising, purchases, analytics or further online features. Where a change is significant, we will also give notice in the game or on Google Play where appropriate.</p>
 </section>
 
 <section aria-labelledby="contact">
-  <h2 id="contact">13. Contact us</h2>
+  <h2 id="contact">14. Contact us</h2>
   <p>For privacy questions or requests, contact Qorvian Labs, the publisher of HexaSurge, at <a href="mailto:ammad172@gmail.com">ammad172@gmail.com</a>.</p>
 </section>
 </main>
